@@ -1,0 +1,34 @@
+name: mgo
+description: A cross-platform SDK for Mango blockchain, supporting Mobile, Web and Desktop.
+version: 0.1.0
+homepage: https://github.com/MangoNet-Labs/mgo-dart-sdk
+repository: https://github.com/MangoNet-Labs/mgo-dart-sdk
+issue_tracker: https://github.com/MangoNet-Labs/mgo-dart-sdk/issues
+topics:
+  - mgo
+  - mango-network
+  - blockchain
+  - web3
+  - sdk
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  meta: ^1.12.0
+  bip32: ^2.0.0
+  bip39: ^1.0.6
+  ed25519_edwards: ^0.3.1
+  pointycastle: ^3.7.3
+  bcs: ^0.1.1
+  dio: ^5.1.2
+  hex: ^0.2.0
+  freezed_annotation: ^2.2.0
+  json_annotation: ^4.8.0
+  web_socket_channel: ^2.4.0
+
+dev_dependencies:
+  test: ^1.25.2
+  build_runner: ^2.3.3
+  freezed: ^2.3.2
+  json_serializable: ^6.6.1
